@@ -1,0 +1,10 @@
+{
+  "name": "Acme Analytics",
+  "website": "https://acmeanalytics.example.com",
+  "description": "Acme Analytics builds embedded analytics dashboards that SaaS companies add to their products in days, not months.",
+  "value_proposition": "We help product teams ship customer-facing analytics 10x faster, without building a BI stack from scratch.",
+  "sender_name": "Jordan Lee",
+  "sender_title": "Head of Partnerships",
+  "sender_email": "jordan@acmeanalytics.example.com",
+  "tone": "warm, direct, and a little informal"
+}
